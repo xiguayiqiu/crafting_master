@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    " x ",
+    " b "
+  ],
+  "key": {
+    "b": "minecraft:bone",
+    "x": "minecraft:emerald"
+  },
+  "result": {
+    "id": "crafting_master:emerald_sword_crushed_bone",
+    "count": 1
+  }
+}

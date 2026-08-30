@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "axa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:emerald",
+    "x": "minecraft:bone"
+  },
+  "result": {
+    "id": "crafting_master:skull_core",
+    "count": 1
+  }
+}

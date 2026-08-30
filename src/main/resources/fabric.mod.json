@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "crafting_master",
+	"version": "${version}",
+	"name": "合成大师",
+	"description": "意想不到的合成方式§5并还原废弃的合成§5配方",
+	"authors": [
+		"弈秋啊"
+	],
+	"contact": {
+		"homepage": "https://space.bilibili.com/3632306925340748?spm_id_from=333.1007.0.0",
+		"sources": "https://github.com/xiguayiqiu/crafting_master"
+	},
+	"license": "GNU-3.0",
+	"icon": "assets/crafting_master/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.yiqiu.Crafting_Master"
+		],
+		"client": [
+			"org.yiqiu.client.Crafting_MasterClient"
+		],
+		"fabric-datagen": [
+			"org.yiqiu.client.Crafting_MasterDataGenerator"
+		]
+	},
+	"mixins": [
+		"crafting_master.mixins.json",
+		{
+			"config": "crafting_master.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

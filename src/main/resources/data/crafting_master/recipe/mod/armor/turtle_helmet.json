@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["###","#a#"],"key":{"#": "minecraft:turtle_shell", "a": "crafting_master:helmet_mold"},"result":{"id":"minecraft:turtle_helmet","count":1}}

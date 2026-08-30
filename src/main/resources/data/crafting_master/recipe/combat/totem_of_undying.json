@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "cxc",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "x": "minecraft:golden_apple",
+    "c": "minecraft:emerald"
+  },
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+  }
+}

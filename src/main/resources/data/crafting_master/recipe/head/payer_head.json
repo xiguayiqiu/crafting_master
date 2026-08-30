@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "axa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:poppy",
+    "x": "crafting_master:skull_core"
+  },
+  "result": {
+    "id": "minecraft:player_head",
+    "count": 1
+  }
+}

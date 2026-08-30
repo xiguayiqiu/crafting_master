@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#x#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "x": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "crafting_master:mold_core",
+    "count": 1
+  }
+}

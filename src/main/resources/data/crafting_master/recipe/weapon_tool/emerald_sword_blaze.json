@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    " x ",
+    " b "
+  ],
+  "key": {
+    "b": "minecraft:blaze_rod",
+    "x": "minecraft:emerald"
+  },
+  "result": {
+    "id": "crafting_master:emerald_sword_blaze",
+    "count": 1
+  }
+}

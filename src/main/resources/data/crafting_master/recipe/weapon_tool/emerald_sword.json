@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    " x ",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "x": "minecraft:emerald"
+  },
+  "result": {
+    "id": "crafting_master:emerald_sword",
+    "count": 1
+  }
+}

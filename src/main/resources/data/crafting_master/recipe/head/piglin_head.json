@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "axa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "x": "crafting_master:skull_core"
+  },
+  "result": {
+    "id": "minecraft:piglin_head",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "axa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:dragon_breath",
+    "x": "crafting_master:skull_core"
+  },
+  "result": {
+    "id": "minecraft:dragon_head",
+    "count": 1
+  }
+}
